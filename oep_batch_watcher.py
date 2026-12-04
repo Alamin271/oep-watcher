@@ -27,7 +27,7 @@ PASSWORD = os.environ["OEP_PASSWORD"]
 
 DIVISION = "Dhaka"
 DISTRICT = "Tangail"
-TTC = "Technical Training Center, Nagarpur"
+TTC = "Technical Training Center, Kalihati"
 
 TG_TOKEN = os.environ["TG_BOT_TOKEN"]
 TG_CHAT = os.environ["TG_CHAT_ID"]
